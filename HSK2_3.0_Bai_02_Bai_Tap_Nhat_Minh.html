@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài tập HSK 2 · Bài 2 | Tiếng Trung Nhật Minh</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#172c36;--soft:#4d636b;--green:#145649;--line:#cadbd4;--han:"Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif}
+body{margin:0;background:#f1f6f3;color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:24px 20px 56px}
+header,section{border-radius:18px;background:#fff;padding:clamp(17px,4vw,32px);margin-bottom:18px;border:1px solid var(--line)}
+header{background:#114b40;color:#fff;border:0}
+.brand{font-weight:650;color:#bce8d5;margin:0}
+h1{font-size:clamp(25px,5vw,40px);margin:6px 0 0;line-height:1.15}
+.subtitle{margin:10px 0 18px;color:#e5f6ed}
+.han,[lang=zh-Hans]{font-family:var(--han)}
+.subtitle [lang]{font-size:1.16em}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end}
+.name{flex:1;min-width:180px;font-weight:600}
+.name input{display:block;width:100%;margin-top:5px}
+button{background:#d8f2e6;color:#103e34;border:0;border-radius:8px;padding:10px 15px;font:inherit;font-weight:650;cursor:pointer}
+nav{display:flex;flex-wrap:wrap;gap:7px 15px;margin:4px 0 18px}
+nav a{color:var(--green);font-weight:620;text-underline-offset:3px}
+h2{margin:0;font-size:clamp(21px,4vw,28px);line-height:1.25}
+.help{margin:7px 0 14px;color:var(--soft)}
+.bank{display:flex;flex-wrap:wrap;gap:6px;background:#edf6ee;border-radius:9px;padding:9px 12px;margin:12px 0}
+.bank span{background:white;border:1px solid var(--line);border-radius:6px;padding:1px 8px;font-size:1.06rem}
+ol{padding-left:1.75em;margin:0}
+li{padding:10px 0 12px;border-bottom:1px solid #e6eeea;break-inside:avoid}
+li:last-child{border-bottom:0}
+li::marker{color:var(--green);font-weight:700}
+.prompt{display:block;font-weight:560}
+.prompt:lang(zh-Hans){font-size:1.24rem;font-weight:500}
+input,textarea{color:var(--ink);background:#fff;border:1px solid #a9c2b9;border-radius:8px;padding:8px 10px;font:inherit;min-width:0}
+input[data-answer]{width:min(6.3em,100%);padding:4px 7px;text-align:center;margin:3px 3px}
+textarea{display:block;width:100%;margin-top:7px;min-height:2.75em;resize:vertical}
+textarea:lang(zh-Hans),input[data-answer]{font-family:var(--han)}
+:focus-visible{outline:3px solid #bf6c16;outline-offset:2px}
+#progress{min-height:1.5em;margin:10px 0 0;font-size:.94rem;color:#e5f6ed}
+@media print{
+ @page{margin:13mm}
+ body,header,section{color:#000;background:#fff}
+ main{max-width:none;padding:0}
+ header,section{padding:0;border:0;border-radius:0;margin-bottom:12px}
+ .brand,.subtitle,.help{color:#222}
+ nav,button,#progress{display:none}
+ h2,.bank{break-after:avoid}
+ li{padding:5px 0}
+ textarea{min-height:2.3em;overflow:visible}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="brand">Tiếng Trung Nhật Minh</p>
+<h1>Bài tập HSK 2 (3.0) · Bài 2</h1>
+<p class="subtitle"><span lang="zh-Hans">还是打车去北大吧</span> · Ôn từ mới và ngữ pháp</p>
+<div class="toolbar">
+<label class="name">Họ và tên<input id="student" autocomplete="name" placeholder="Nhập họ và tên"></label>
+<button id="print" type="button">In / Lưu PDF</button>
+</div>
+<p id="progress" role="status"></p>
+</header>
+<nav aria-label="Các phần bài tập">
+<a href="#dien">I. Điền từ</a><a href="#trung-viet">II. Trung → Việt</a>
+<a href="#viet-trung">III. Việt → Trung</a><a href="#dat-cau">IV. Đặt câu</a>
+</nav>
+<section id="dien">
+<h2>I. Điền từ vào chỗ trống</h2>
+<p class="help">Chọn từ trong khung và gõ chữ Hán. Mỗi từ dùng một lần trong nhóm.</p>
+<div class="bank" lang="zh-Hans"><span>远</span><span>网上</span><span>票</span><span>公交车</span><span>但</span></div>
+<ol>
+<li><label class="prompt" lang="zh-Hans">我每天坐<input id="q1" data-answer aria-label="Câu 1" maxlength="8">去公司。</label></li>
+<li><label class="prompt" lang="zh-Hans">我想去看电影，<input id="q2" data-answer aria-label="Câu 2" maxlength="8">今天没有时间。</label></li>
+<li><label class="prompt" lang="zh-Hans">我家离学校不<input id="q3" data-answer aria-label="Câu 3" maxlength="8">，走五分钟就到。</label></li>
+<li><label class="prompt" lang="zh-Hans">我想买两张电影<input id="q4" data-answer aria-label="Câu 4" maxlength="8">。</label></li>
+<li><label class="prompt" lang="zh-Hans">我喜欢在<input id="q5" data-answer aria-label="Câu 5" maxlength="8">买东西。</label></li>
+</ol>
+<div class="bank" lang="zh-Hans"><span>过来</span><span>多</span><span>还是</span><span>间</span><span>别</span></div>
+<ol start="6">
+<li><label class="prompt" lang="zh-Hans">外边在下大雨，我们<input id="q6" data-answer aria-label="Câu 6" maxlength="8">打车回家吧。</label></li>
+<li><label class="prompt" lang="zh-Hans">这所学校有三<input id="q7" data-answer aria-label="Câu 7" maxlength="8">教室。</label></li>
+<li><label class="prompt" lang="zh-Hans">老师说：“<input id="q8" data-answer aria-label="Câu 8" maxlength="8">在教室里吃东西。”</label></li>
+<li><label class="prompt" lang="zh-Hans">我在门口等你，你快<input id="q9" data-answer aria-label="Câu 9" maxlength="8">吧！</label></li>
+<li><label class="prompt" lang="zh-Hans">这本书四十<input id="q10" data-answer aria-label="Câu 10" maxlength="8">块钱。</label></li>
+</ol>
+</section>
+<section id="trung-viet">
+<h2>II. Dịch Trung → Việt</h2>
+<p class="help">Viết bản dịch tự nhiên, đủ ý.</p>
+<ol start="11">
+<li><label class="prompt" for="q11" lang="zh-Hans">我想坐公交车去，但车站离我家很远。</label><textarea id="q11" data-answer rows="1"></textarea></li>
+<li><label class="prompt" for="q12" lang="zh-Hans">那间教室里有二十多名学生。</label><textarea id="q12" data-answer rows="1"></textarea></li>
+<li><label class="prompt" for="q13" lang="zh-Hans">你在网上买的电影票多少钱？</label><textarea id="q13" data-answer rows="1"></textarea></li>
+<li><label class="prompt" for="q14" lang="zh-Hans">外边很冷，我们还是在家吃饭吧。</label><textarea id="q14" data-answer rows="1"></textarea></li>
+<li><label class="prompt" for="q15" lang="zh-Hans">我现在上课呢，你先别过来。</label><textarea id="q15" data-answer rows="1"></textarea></li>
+</ol>
+</section>
+<section id="viet-trung">
+<h2>III. Dịch Việt → Trung</h2>
+<p class="help">Viết câu hoàn chỉnh bằng chữ Hán.</p>
+<ol start="16">
+<li><label class="prompt" for="q16">Sắp muộn rồi, chúng ta nên đi taxi thì hơn.</label><textarea id="q16" data-answer lang="zh-Hans" rows="1"></textarea></li>
+<li><label class="prompt" for="q17">Trường chúng tôi có hơn ba mươi sinh viên nước ngoài.</label><textarea id="q17" data-answer lang="zh-Hans" rows="1"></textarea></li>
+<li><label class="prompt" for="q18">Chiếc áo bạn mua trên mạng rất đẹp.</label><textarea id="q18" data-answer lang="zh-Hans" rows="1"></textarea></li>
+<li><label class="prompt" for="q19">Xin hỏi, bến xe có xa đây không?</label><textarea id="q19" data-answer lang="zh-Hans" rows="1"></textarea></li>
+<li><label class="prompt" for="q20">Đây là vé xem phim bạn tôi mua.</label><textarea id="q20" data-answer lang="zh-Hans" rows="1"></textarea></li>
+</ol>
+</section>
+<section id="dat-cau">
+<h2>IV. Dùng từ đặt câu</h2>
+<p class="help">Mỗi mục viết một câu tiếng Trung có dùng từ hoặc mẫu được cho.</p>
+<ol start="21">
+<li><label class="prompt" for="q21" lang="zh-Hans">打车</label><textarea id="q21" data-answer lang="zh-Hans" rows="1"></textarea></li>
+<li><label class="prompt" for="q22" lang="zh-Hans">网上</label><textarea id="q22" data-answer lang="zh-Hans" rows="1"></textarea></li>
+<li><label class="prompt" for="q23" lang="zh-Hans">名</label><textarea id="q23" data-answer lang="zh-Hans" rows="1"></textarea></li>
+<li><label class="prompt" for="q24" lang="zh-Hans">还是……吧</label><textarea id="q24" data-answer lang="zh-Hans" rows="1"></textarea></li>
+<li><label class="prompt" for="q25" lang="zh-Hans">别</label><textarea id="q25" data-answer lang="zh-Hans" rows="1"></textarea></li>
+<li><label class="prompt" for="q26" lang="zh-Hans">过来</label><textarea id="q26" data-answer lang="zh-Hans" rows="1"></textarea></li>
+</ol>
+</section>
+</main>
+<script>
+const answers = [...document.querySelectorAll('[data-answer]')];
+const fields = [document.querySelector('#student'), ...answers];
+const progress = document.querySelector('#progress');
+const storageKey = 'nhat-minh-hsk2-3-bai02-luyen-tap-v1';
+let autoSave = true;
+
+try {
+  const draft = JSON.parse(localStorage.getItem(storageKey) || '{}');
+  fields.forEach(field => {
+    if (typeof draft?.[field.id] === 'string') field.value = draft[field.id];
+  });
+} catch {
+  autoSave = false;
+}
+
+function updateProgress() {
+  const completed = answers.filter(field => field.value.trim()).length;
+  progress.textContent = 'Đã làm ' + completed + '/' + answers.length + ' câu'
+    + (autoSave ? ' · Tự lưu trên trình duyệt này.' : '.');
+}
+
+document.addEventListener('input', event => {
+  if (!fields.includes(event.target)) return;
+  if (autoSave) {
+    try {
+      const draft = Object.fromEntries(fields.map(field => [field.id, field.value]));
+      localStorage.setItem(storageKey, JSON.stringify(draft));
+    } catch {
+      autoSave = false;
+    }
+  }
+  updateProgress();
+});
+
+document.querySelector('#print').addEventListener('click', () => window.print());
+updateProgress();
+</script>
+</body>
+</html>
